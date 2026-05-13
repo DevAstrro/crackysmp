@@ -1,0 +1,315 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&amp;family=Inter:wght@300;400;500;600&amp;family=Press+Start+2P&amp;family=Space+Mono:wght@400;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+        tailwind.config = {
+          darkMode: "class",
+          theme: {
+            extend: {
+              "colors": {
+                      "surface-tint": "#e9c349",
+                      "on-error": "#690005",
+                      "primary": "#f2ca50",
+                      "on-secondary-fixed-variant": "#832700",
+                      "surface-container-high": "#2a292f",
+                      "surface-bright": "#39383e",
+                      "secondary-container": "#fa5c1c",
+                      "on-surface": "#e4e1e9",
+                      "on-primary": "#3c2f00",
+                      "primary-fixed-dim": "#e9c349",
+                      "surface-container-lowest": "#0e0e13",
+                      "on-surface-variant": "#d0c5af",
+                      "surface-dim": "#131318",
+                      "surface-variant": "#35343a",
+                      "on-tertiary-container": "#005026",
+                      "on-tertiary-fixed": "#00210c",
+                      "secondary": "#ffb59c",
+                      "inverse-surface": "#e4e1e9",
+                      "on-primary-container": "#554300",
+                      "primary-fixed": "#ffe088",
+                      "surface-container-low": "#1b1b20",
+                      "on-error-container": "#ffdad6",
+                      "surface-container": "#1f1f24",
+                      "outline-variant": "#4d4635",
+                      "outline": "#99907c",
+                      "secondary-fixed": "#ffdbcf",
+                      "on-secondary-container": "#511500",
+                      "on-secondary-fixed": "#390c00",
+                      "on-tertiary": "#003919",
+                      "on-background": "#e4e1e9",
+                      "inverse-primary": "#735c00",
+                      "background": "#131318",
+                      "inverse-on-surface": "#303035",
+                      "on-primary-fixed-variant": "#574500",
+                      "on-tertiary-fixed-variant": "#005227",
+                      "on-secondary": "#5c1900",
+                      "on-primary-fixed": "#241a00",
+                      "surface-container-highest": "#35343a",
+                      "tertiary-container": "#51c979",
+                      "surface": "#131318",
+                      "primary-container": "#d4af37",
+                      "error-container": "#93000a",
+                      "tertiary-fixed-dim": "#66dd8b",
+                      "tertiary-fixed": "#83fba5",
+                      "secondary-fixed-dim": "#ffb59c",
+                      "tertiary": "#6fe692",
+                      "error": "#ffb4ab"
+              },
+              "borderRadius": {
+                      "DEFAULT": "0.125rem",
+                      "lg": "0.25rem",
+                      "xl": "0.5rem",
+                      "full": "0.75rem"
+              },
+              "spacing": {
+                      "stack-sm": "0.5rem",
+                      "stack-lg": "2rem",
+                      "margin-desktop": "4rem",
+                      "container-max": "1280px",
+                      "stack-md": "1rem",
+                      "section-gap": "8rem",
+                      "margin-mobile": "1.5rem",
+                      "gutter": "1.5rem"
+              },
+              "fontFamily": {
+                      "headline-md": ["Space Grotesk"],
+                      "body-md": ["Inter"],
+                      "label-sm": ["Space Mono"],
+                      "headline-lg-mobile": ["Space Grotesk"],
+                      "headline-lg": ["Space Grotesk"],
+                      "display-pixel": ["Press Start 2P"],
+                      "body-lg": ["Inter"]
+              },
+              "fontSize": {
+                      "headline-md": ["24px", {"lineHeight": "32px", "fontWeight": "600"}],
+                      "body-md": ["16px", {"lineHeight": "24px", "fontWeight": "400"}],
+                      "label-sm": ["12px", {"lineHeight": "16px", "fontWeight": "500"}],
+                      "headline-lg-mobile": ["32px", {"lineHeight": "40px", "fontWeight": "700"}],
+                      "headline-lg": ["40px", {"lineHeight": "48px", "fontWeight": "700"}],
+                      "display-pixel": ["48px", {"lineHeight": "60px", "letterSpacing": "-2%", "fontWeight": "400"}],
+                      "body-lg": ["18px", {"lineHeight": "28px", "fontWeight": "400"}]
+              }
+            },
+          },
+        }
+    </script>
+<style>
+        .glass-card {
+            background: rgba(31, 31, 36, 0.6);
+            backdrop-filter: blur(12px);
+            border-top: 1px solid rgba(255, 255, 255, 0.1);
+            border-left: 1px solid rgba(255, 255, 255, 0.1);
+        }
+        .gold-glow:hover {
+            box-shadow: 0 0 25px rgba(242, 202, 80, 0.15);
+            border-color: #f2ca50;
+        }
+        .shimmer {
+            background: linear-gradient(90deg, transparent, rgba(242, 202, 80, 0.2), transparent);
+            background-size: 200% 100%;
+            animation: shimmer-anim 2s infinite linear;
+        }
+        @keyframes shimmer-anim {
+            0% { background-position: -200% 0; }
+            100% { background-position: 200% 0; }
+        }
+    </style>
+</head>
+<body class="bg-background text-on-background font-body-md selection:bg-primary selection:text-on-primary">
+<!-- TopAppBar -->
+<header class="fixed top-0 w-full z-50 bg-background/80 backdrop-blur-xl border-b border-outline-variant/30 shadow-2xl">
+<div class="flex justify-between items-center h-20 px-margin-desktop max-w-container-max mx-auto">
+<div class="flex items-center gap-4">
+<span class="font-display-pixel text-headline-lg text-primary uppercase tracking-tighter">Cracky SMP</span>
+</div>
+<nav class="hidden md:flex items-center gap-stack-lg">
+<a class="text-on-surface-variant hover:text-primary transition-colors font-headline-md text-[18px]" href="#">Home</a>
+<a class="text-primary font-bold border-b-2 border-primary pb-1 font-headline-md text-[18px]" href="#">Store</a>
+<a class="text-on-surface-variant hover:text-primary transition-colors font-headline-md text-[18px]" href="#">Vote</a>
+<a class="text-on-surface-variant hover:text-primary transition-colors font-headline-md text-[18px]" href="#">Discord</a>
+<a class="text-on-surface-variant hover:text-primary transition-colors font-headline-md text-[18px]" href="#">Stats</a>
+</nav>
+<div class="flex items-center gap-4">
+<button class="text-on-surface-variant hover:text-on-surface transition-colors font-headline-md text-[16px]">Login</button>
+<button class="bg-primary text-on-primary px-6 py-2 rounded-lg font-headline-md text-[16px] hover:scale-105 active:scale-95 transition-all shadow-lg shadow-primary/20">Play Now</button>
+</div>
+</div>
+</header>
+<!-- Hero Section -->
+<section class="relative h-[819px] flex items-center justify-center overflow-hidden">
+<div class="absolute inset-0 z-0">
+<div class="absolute inset-0 bg-gradient-to-b from-transparent via-background/60 to-background z-10"></div>
+<img class="w-full h-full object-cover" data-alt="A breathtaking Minecraft cinematic landscape featuring a massive obsidian castle with golden towers under a dramatic sunset sky. The lighting is cinematic and high-contrast, with warm orange and deep purple hues. The atmosphere is prestigious and elite, reflecting a professional gaming environment with subtle atmospheric fog and volumetric lighting effects." src="https://lh3.googleusercontent.com/aida-public/AB6AXuD7XpPusoG7kxwJS_Sf7k99KScqTYiU60Uw53Y1f67Rt6EyaKOABb5US6k9za74bxq4wh_Uh8SXxIUhhK4UBQUJ7ZX__raN-qVH3JNqgBwhEld1exce5HQv6_yYu6Zpq56fP3AAEbPm_AYvQwHZeQ8wxvgG3O0SP4bvVEms9Mfwn-DqDMR6aRAZqhwzNGIFNhEwB1r_E2ZfTouEmQKcGYN966zEkc1OXB72ojKZK29uIYrj_5p6gGq1slzxp0Ek_Ag1TgHpT5FctH3n"/>
+</div>
+<div class="relative z-20 text-center max-w-4xl px-margin-mobile">
+<span class="text-primary font-label-sm tracking-[0.3em] uppercase mb-4 block">Official Marketplace</span>
+<h1 class="font-display-pixel text-headline-lg text-white mb-6 leading-tight">THE CRACKY STORE</h1>
+<p class="font-body-lg text-on-surface-variant max-w-2xl mx-auto mb-10">Support the community and gain access to exclusive ranks, crate keys, and premium perks. Elevate your SMP experience today.</p>
+<div class="flex gap-4 justify-center">
+<a class="bg-secondary-container text-white px-8 py-4 rounded-xl font-headline-md hover:scale-105 transition-transform flex items-center gap-2" href="#ranks">
+<span class="material-symbols-outlined" data-icon="shopping_cart">shopping_cart</span>
+                    Browse Ranks
+                </a>
+<a class="border border-outline text-on-surface px-8 py-4 rounded-xl font-headline-md hover:bg-surface-variant/30 transition-all" href="#crates">Crate Keys</a>
+</div>
+</div>
+</section>
+<!-- Main Content Container -->
+<main class="max-w-container-max mx-auto px-margin-desktop py-stack-lg flex flex-col lg:flex-row gap-gutter">
+<!-- Store Catalog -->
+<div class="flex-1 space-y-section-gap">
+<!-- Server Ranks -->
+<section class="scroll-mt-32" id="ranks">
+<div class="flex items-center gap-4 mb-stack-lg">
+<span class="material-symbols-outlined text-primary text-4xl" data-icon="workspace_premium" data-weight="fill">workspace_premium</span>
+<h2 class="font-headline-lg text-white">Server Ranks</h2>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+<!-- Overlord -->
+<div class="glass-card gold-glow rounded-xl p-stack-md flex flex-col group transition-all duration-300">
+<div class="h-48 rounded-lg mb-stack-md overflow-hidden bg-surface-container relative">
+<img class="w-full h-full object-cover transition-transform group-hover:scale-110" data-alt="A digital illustration of a regal Minecraft monarch in dark obsidian armor with gold filigree and a glowing yellow crown. The character stands in a powerful pose against a background of floating golden particles. The style is detailed and prestigious, fitting for a top-tier server rank with a dark, glassmorphic UI aesthetic." src="https://lh3.googleusercontent.com/aida-public/AB6AXuANTqVzSahVW470D6jhVIaVn7CtAyTmj9A3CgdZ0RYNxXDBtgTj2nS4n0Iv8ILB72o-cVpNc4BJbQR9GAyrv2-t6XwDJl8L4p6UlkpH8QktrWp8Nv-J7q2bcNV-m_VQa6Cw9_jUkMlKBEW-fVsfoflmwyoVmM7v8MUldhwbYmFm8_twcF8wCkD0rd4UZ0wF_kAwowpJPhQYrH8g9OM07OTcd3qzZdihpn7ce74wOkXGg1J-jL3aoI9WzXecp6APVhU8GBmVxSFZDjoA"/>
+<div class="absolute top-2 right-2 bg-primary text-on-primary px-3 py-1 rounded-full font-label-sm">BEST VALUE</div>
+</div>
+<h3 class="font-headline-md text-primary mb-2 uppercase">Overlord</h3>
+<p class="font-body-md text-on-surface-variant mb-6 flex-1">The ultimate rank. Includes priority queue, unique colored name, special particle effects, and 10 homes.</p>
+<div class="flex items-center justify-between mt-auto">
+<span class="font-display-pixel text-[18px] text-primary">$49.99</span>
+<button class="bg-primary-container text-on-primary-container px-4 py-2 rounded font-headline-md text-sm hover:brightness-110 transition-all">ADD TO CART</button>
+</div>
+</div>
+<!-- Warlord -->
+<div class="glass-card gold-glow rounded-xl p-stack-md flex flex-col group transition-all duration-300">
+<div class="h-48 rounded-lg mb-stack-md overflow-hidden bg-surface-container">
+<img class="w-full h-full object-cover transition-transform group-hover:scale-110" data-alt="A professional Minecraft skin render of a battle-hardened warrior with golden armor accents and a glowing sword. The scene is lit with cinematic orange lights and deep shadows, emphasizing the elite warlord theme. The composition is clean and modern, integrated into a high-end gaming UI design." src="https://lh3.googleusercontent.com/aida-public/AB6AXuA2BS14tXgfCNH4ZfwTpLaArAOkzGBu8qrsjizlkJebuyECVwgISt1Mg0qEAJKKZbCbNYaLs_NTHmt9Fd8lgO6xY1PtLG9aHfxsQHRYW5AiVF3PPOeY6Sx_N-CXR95Vh4Gie83445ff-7v0wGs-LGVhSce7qCAgUmP7MqYT3S0ImTlvOIsEHK0VupgWQoLSCulMiUCSPugh5rRuqJ0RabjBgoPVcCgKuWrYE47yESER9hH4pqLc3eeW1HJ8TSaznt8BDcJtGwZMSDe_"/>
+</div>
+<h3 class="font-headline-md text-secondary mb-2 uppercase">Warlord</h3>
+<p class="font-body-md text-on-surface-variant mb-6 flex-1">A rank for the brave. Includes 5 homes, special /kit warlord, and a custom Discord role.</p>
+<div class="flex items-center justify-between mt-auto">
+<span class="font-display-pixel text-[18px] text-secondary">$24.99</span>
+<button class="bg-secondary-container text-white px-4 py-2 rounded font-headline-md text-sm hover:brightness-110 transition-all">ADD TO CART</button>
+</div>
+</div>
+<!-- Knight -->
+<div class="glass-card gold-glow rounded-xl p-stack-md flex flex-col group transition-all duration-300">
+<div class="h-48 rounded-lg mb-stack-md overflow-hidden bg-surface-container">
+<img class="w-full h-full object-cover transition-transform group-hover:scale-110" data-alt="A stylized Minecraft render of a knight in polished silver and gold armor standing before a fortress gate. The lighting is bright and heroic with golden lens flares. The image has a clean, high-resolution finish that complements a modern dark-mode gaming website design." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDBvq4ppJjsIuWJny10ilwQOgJD4M9aGtm_lN57y-blmS779w451yP5dF0K6jk4993on4z6qwnP7bzGzLzTkzho-ViGx_geGGCrZeDAq8uRz7C6W0SNKjIPdcyAjt9z06WQoc5_HpdE_M-1r7YpIS-wEW53TsRAy8YMnl7Mqp8mOsv5svXf-sz-fti9pNPRczP4Tex_qCsOhuw_PPp0km0fM2qeWrWG2j0Vbb0qIqlc8my_pJF3kBTJG2WKBZxFlf8LXuqwfrUY1PLR"/>
+</div>
+<h3 class="font-headline-md text-tertiary mb-2 uppercase">Knight</h3>
+<p class="font-body-md text-on-surface-variant mb-6 flex-1">Basic donor rank. Includes 3 homes, /nick permissions, and a bronze name color.</p>
+<div class="flex items-center justify-between mt-auto">
+<span class="font-display-pixel text-[18px] text-tertiary">$9.99</span>
+<button class="bg-tertiary-container text-on-tertiary-container px-4 py-2 rounded font-headline-md text-sm hover:brightness-110 transition-all">ADD TO CART</button>
+</div>
+</div>
+</div>
+</section>
+<!-- Crates & Keys -->
+<section class="scroll-mt-32" id="crates">
+<div class="flex items-center gap-4 mb-stack-lg">
+<span class="material-symbols-outlined text-primary text-4xl" data-icon="lock_open" data-weight="fill">lock_open</span>
+<h2 class="font-headline-lg text-white">Crates &amp; Keys</h2>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+<!-- Common -->
+<div class="glass-card gold-glow rounded-xl p-stack-md group transition-all border-outline-variant/20 hover:bg-surface-variant/40">
+<div class="text-center mb-4">
+<span class="material-symbols-outlined text-6xl text-on-surface-variant/50" data-icon="key">key</span>
+</div>
+<h4 class="font-headline-md text-on-surface text-center mb-1">Common Key</h4>
+<p class="font-label-sm text-on-surface-variant text-center mb-4">60% Win Rate</p>
+<div class="bg-surface-container-high rounded p-2 mb-6">
+<ul class="text-[12px] space-y-1 text-on-surface-variant font-label-sm">
+<li>• Iron Ingots (30%)</li>
+<li>• Coal (40%)</li>
+<li>• Food Pack (30%)</li>
+</ul>
+</div>
+<button class="w-full border border-outline-variant py-2 font-headline-md text-sm group-hover:bg-on-surface group-hover:text-surface transition-all">$1.99</button>
+</div>
+<!-- Rare -->
+<div class="glass-card gold-glow rounded-xl p-stack-md group transition-all border-outline-variant/20 hover:bg-surface-variant/40">
+<div class="text-center mb-4">
+<span class="material-symbols-outlined text-6xl text-tertiary" data-icon="key" data-weight="fill">key</span>
+</div>
+<h4 class="font-headline-md text-tertiary text-center mb-1">Rare Key</h4>
+<p class="font-label-sm text-on-surface-variant text-center mb-4">40% Win Rate</p>
+<div class="bg-surface-container-high rounded p-2 mb-6">
+<ul class="text-[12px] space-y-1 text-on-surface-variant font-label-sm">
+<li>• Gold Ingots (20%)</li>
+<li>• Diamond (5%)</li>
+<li>• XP Bottles (75%)</li>
+</ul>
+</div>
+<button class="w-full border border-tertiary py-2 text-tertiary font-headline-md text-sm group-hover:bg-tertiary group-hover:text-on-tertiary transition-all">$4.99</button>
+</div>
+<!-- Epic -->
+<div class="glass-card gold-glow rounded-xl p-stack-md group transition-all border-outline-variant/20 hover:bg-surface-variant/40">
+<div class="text-center mb-4">
+<span class="material-symbols-outlined text-6xl text-secondary" data-icon="key" data-weight="fill">key</span>
+</div>
+<h4 class="font-headline-md text-secondary text-center mb-1">Epic Key</h4>
+<p class="font-label-sm text-on-surface-variant text-center mb-4">25% Win Rate</p>
+<div class="bg-surface-container-high rounded p-2 mb-6">
+<ul class="text-[12px] space-y-1 text-on-surface-variant font-label-sm">
+<li>• Enchanted Apple (10%)</li>
+<li>• Totem (15%)</li>
+<li>• Netheite Scraps (5%)</li>
+</ul>
+</div>
+<button class="w-full border border-secondary py-2 text-secondary font-headline-md text-sm group-hover:bg-secondary group-hover:text-on-secondary transition-all">$9.99</button>
+</div>
+<!-- Legendary -->
+<div class="glass-card gold-glow rounded-xl p-stack-md group transition-all border-primary/40 bg-primary/5 hover:bg-primary/10">
+<div class="text-center mb-4">
+<span class="material-symbols-outlined text-6xl text-primary" data-icon="key" data-weight="fill">key</span>
+</div>
+<h4 class="font-headline-md text-primary text-center mb-1">Legendary Key</h4>
+<p class="font-label-sm text-on-surface-variant text-center mb-4">10% Win Rate</p>
+<div class="bg-surface-container-high rounded p-2 mb-6">
+<ul class="text-[12px] space-y-1 text-on-surface-variant font-label-sm">
+<li>• Full Diamond Gear (5%)</li>
+<li>• Elysia Rank (1%)</li>
+<li>• 50k Coins (94%)</li>
+</ul>
+</div>
+<button class="w-full bg-primary py-2 text-on-primary font-headline-md text-sm hover:brightness-110 transition-all">$19.99</button>
+</div>
+</div>
+</section>
+<!-- Unbans -->
+<section class="scroll-mt-32" id="unbans">
+<div class="glass-card rounded-2xl p-stack-lg border border-outline-variant/30 relative overflow-hidden">
+<div class="absolute -right-12 -bottom-12 opacity-10">
+<span class="material-symbols-outlined text-[200px]" data-icon="gavel">gavel</span>
+</div>
+<div class="relative z-10">
+<h2 class="font-headline-lg text-white mb-4">Second Chances</h2>
+<p class="font-body-lg text-on-surface-variant mb-8 max-w-xl">Did you make a mistake? We believe in redemption. Purchase an Unban Pass to return to the server immediately or file a free appeal with our moderation team.</p>
+<div class="flex flex-col sm:flex-row gap-4">
+<button class="bg-error text-on-error px-8 py-4 rounded-xl font-headline-md hover:bg-error/90 transition-colors flex items-center gap-2">
+<span class="material-symbols-outlined" data-icon="door_front">door_front</span>
+                                Purchase Unban Pass - $20
+                            </button>
+<button class="bg-surface-container-highest text-on-surface px-8 py-4 rounded-xl font-headline-md hover:bg-surface-variant transition-colors">
+                                File Free Appeal
+                            </button>
+</div>
+</div>
+</div>
+</section>
+</div>
+<!-- Sidebar Activity & Goals -->
+<aside class="w-full lg:w-80 space-y-stack-lg">
+<!-- Funding Goal -->
+<div class="glass-card rounded-xl p-stack-md border border-outline-variant/30">
+<h3 class="font-headline-md text-white mb-4 flex items-center gap-2">
+<span class="material-symbols-outlined text-primary" data-icon="monitoring">monitoring</span>
+                    Goal: Dec 2024
+                

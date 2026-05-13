@@ -1,0 +1,308 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Cracky SMP - Your Premium Survival Experience</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;family=Press+Start+2P&amp;family=Space+Grotesk:wght@400;600;700&amp;family=Space+Mono:wght@400;700&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+          darkMode: "class",
+          theme: {
+            extend: {
+              "colors": {
+                      "on-secondary-fixed-variant": "#832700",
+                      "surface-container-high": "#2a292f",
+                      "on-primary-fixed-variant": "#574500",
+                      "background": "#131318",
+                      "on-tertiary-container": "#005026",
+                      "surface-tint": "#e9c349",
+                      "surface-container-low": "#1b1b20",
+                      "secondary-container": "#fa5c1c",
+                      "tertiary": "#6fe692",
+                      "inverse-on-surface": "#303035",
+                      "secondary-fixed": "#ffdbcf",
+                      "secondary-fixed-dim": "#ffb59c",
+                      "on-tertiary-fixed": "#00210c",
+                      "primary-fixed-dim": "#e9c349",
+                      "on-error-container": "#ffdad6",
+                      "on-surface": "#e4e1e9",
+                      "on-secondary": "#5c1900",
+                      "inverse-surface": "#e4e1e9",
+                      "outline": "#99907c",
+                      "inverse-primary": "#735c00",
+                      "secondary": "#ffb59c",
+                      "on-secondary-fixed": "#390c00",
+                      "primary-fixed": "#ffe088",
+                      "on-tertiary": "#003919",
+                      "on-surface-variant": "#d0c5af",
+                      "surface-variant": "#35343a",
+                      "surface-dim": "#131318",
+                      "on-primary-fixed": "#241a00",
+                      "on-tertiary-fixed-variant": "#005227",
+                      "surface-container": "#1f1f24",
+                      "on-primary-container": "#554300",
+                      "surface-bright": "#39383e",
+                      "tertiary-fixed": "#83fba5",
+                      "on-background": "#e4e1e9",
+                      "on-secondary-container": "#511500",
+                      "outline-variant": "#4d4635",
+                      "primary-container": "#d4af37",
+                      "primary": "#f2ca50",
+                      "on-error": "#690005",
+                      "on-primary": "#3c2f00",
+                      "tertiary-fixed-dim": "#66dd8b",
+                      "surface": "#131318",
+                      "surface-container-lowest": "#0e0e13",
+                      "surface-container-highest": "#35343a",
+                      "error": "#ffb4ab",
+                      "tertiary-container": "#51c979",
+                      "error-container": "#93000a"
+              },
+              "borderRadius": {
+                      "DEFAULT": "0.125rem",
+                      "lg": "0.25rem",
+                      "xl": "0.5rem",
+                      "full": "0.75rem"
+              },
+              "spacing": {
+                      "section-gap": "6rem",
+                      "stack-lg": "2rem",
+                      "stack-sm": "0.5rem",
+                      "gutter": "1.5rem",
+                      "margin-mobile": "1.5rem",
+                      "margin-desktop": "4rem",
+                      "container-max": "1200px",
+                      "stack-md": "1rem"
+              },
+              "fontFamily": {
+                      "display-pixel": ["Press Start 2P"],
+                      "body-lg": ["Inter"],
+                      "headline-lg-mobile": ["Space Grotesk"],
+                      "headline-md": ["Space Grotesk"],
+                      "label-sm": ["Space Mono"],
+                      "body-md": ["Inter"],
+                      "headline-lg": ["Space Grotesk"]
+              },
+              "fontSize": {
+                      "display-pixel": ["48px", {"lineHeight": "60px", "letterSpacing": "-2%", "fontWeight": "400"}],
+                      "body-lg": ["18px", {"lineHeight": "28px", "fontWeight": "400"}],
+                      "headline-lg-mobile": ["32px", {"lineHeight": "40px", "fontWeight": "700"}],
+                      "headline-md": ["24px", {"lineHeight": "32px", "fontWeight": "600"}],
+                      "label-sm": ["12px", {"lineHeight": "16px", "fontWeight": "500"}],
+                      "body-md": ["16px", {"lineHeight": "24px", "fontWeight": "400"}],
+                      "headline-lg": ["40px", {"lineHeight": "48px", "fontWeight": "700"}]
+              }
+            },
+          },
+        }
+      </script>
+<style>
+        .material-symbols-outlined {
+          font-variation-settings: 'FILL' 1, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        @keyframes float {
+            0%, 100% { transform: translateY(0); }
+            50% { transform: translateY(-10px); }
+        }
+        .animate-float {
+            animation: float 6s ease-in-out infinite;
+        }
+        .glow-hover {
+            transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+        .glow-hover:hover {
+            box-shadow: 0 0 25px rgba(242, 202, 80, 0.25);
+            border-color: rgba(242, 202, 80, 0.4);
+        }
+        .active-btn:active {
+            transform: scale(0.96);
+            filter: brightness(0.9);
+        }
+    </style>
+</head>
+<body class="bg-background text-on-background font-body-md antialiased selection:bg-primary-container selection:text-on-primary-container">
+<!-- Navigation -->
+<nav class="fixed top-0 w-full z-50 bg-background/80 backdrop-blur-xl border-b border-outline-variant/10">
+<div class="flex justify-between items-center h-20 px-margin-desktop max-w-container-max mx-auto">
+<div class="flex items-center gap-4">
+<a class="h-10 hover:opacity-90 transition-opacity active-btn" href="#">
+<img alt="Cracky SMP Logo" class="h-full w-auto" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBWmmb2Onk24IhlC2FW3KYLwJJwl5xl5ITpaLI3lhA-HeKqfRVsJMkKs2lW2mUuOwMTiJkOUl97Mw9FKZgVR7v5XmljrItLuZdOnRC5DQ0V7BxDT_zNYr57B1ajaNKYQVhl6uIXbQQhjsAy4QF2LOMcVlFH0cMndtxPOGH2jOYG9NPFLsFy5ViC-G2bGfIn0ni2HWNmAoXMmsIsFx1mqtwOXjkd1iBw9kTogdnA4Uax_9MPQdWOwpZZAXxLuTUrxZ1AvpNViD-tcPVf"/>
+</a>
+</div>
+<div class="hidden md:flex items-center gap-10">
+<a class="text-primary font-bold text-[15px] transition-colors relative after:content-[''] after:absolute after:-bottom-1 after:left-0 after:w-full after:h-0.5 after:bg-primary" href="#">Home</a>
+<a class="text-on-surface-variant hover:text-primary font-bold text-[15px] transition-colors" href="#">Store</a>
+<a class="text-on-surface-variant hover:text-primary font-bold text-[15px] transition-colors" href="#">Vote</a>
+<a class="text-on-surface-variant hover:text-primary font-bold text-[15px] transition-colors" href="#">Discord</a>
+<a class="text-on-surface-variant hover:text-primary font-bold text-[15px] transition-colors" href="#">Leaderboards</a>
+</div>
+<div class="hidden md:flex items-center gap-6">
+<a class="text-on-surface-variant hover:text-primary font-bold text-[14px] transition-colors active-btn px-4 py-2" href="#">Sign In</a>
+<a class="bg-primary text-on-primary px-6 py-2.5 rounded-full font-bold text-[14px] hover:shadow-lg hover:shadow-primary/30 active-btn transition-all flex items-center gap-2" href="#">
+<span class="material-symbols-outlined text-[18px]">play_arrow</span>
+    Play Now
+</a>
+</div>
+<button class="md:hidden text-primary p-2 active-btn">
+<span class="material-symbols-outlined text-[32px]">menu</span>
+</button>
+</div>
+</nav>
+<!-- Hero Section -->
+<header class="relative min-h-screen flex items-center justify-center overflow-hidden pt-20">
+<div class="absolute inset-0 z-0">
+<img alt="Landscape" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAx1_YHlEjjTFP10PJ75VauVCGDg9whhW0dGZ9IZHBb1zQ_fMLRv18_0KRIdAS1LG8VzWFe283mnim4ivjKc9Bb8bb63-BML42AQdtOAs2AJXW5bxz4VxHTDXYHwARxpGi3e6EnHeXcFBy1X0DS5nTTcbhtRAm4_7ry3jl5u6LdiCHTDWXg7gEjCPipsZodVu7OfWfxQemD5wjsBpKoR2oF1fj9yAaDWV3a7_LznCGmTSV9T29ZfFEfUNuf2BBtRGpce66Sa_UCCZWp"/>
+<div class="absolute inset-0 bg-gradient-to-b from-background/80 via-background/60 to-background"></div>
+</div>
+<div class="relative z-20 w-full max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop flex flex-col items-center text-center gap-10">
+<div class="w-[220px] md:w-[280px] animate-float">
+<img alt="Cracky SMP Logo" class="w-full h-auto drop-shadow-[0_0_50px_rgba(242,202,80,0.5)]" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBWmmb2Onk24IhlC2FW3KYLwJJwl5xl5ITpaLI3lhA-HeKqfRVsJMkKs2lW2mUuOwMTiJkOUl97Mw9FKZgVR7v5XmljrItLuZdOnRC5DQ0V7BxDT_zNYr57B1ajaNKYQVhl6uIXbQQhjsAy4QF2LOMcVlFH0cMndtxPOGH2jOYG9NPFLsFy5ViC-G2bGfIn0ni2HWNmAoXMmsIsFx1mqtwOXjkd1iBw9kTogdnA4Uax_9MPQdWOwpZZAXxLuTUrxZ1AvpNViD-tcPVf"/>
+</div>
+<div class="flex flex-col gap-6 items-center">
+<h1 class="font-headline-lg text-5xl md:text-7xl text-on-surface tracking-tight font-bold">The survival experience, refined.</h1>
+<p class="font-body-lg text-lg md:text-2xl text-on-surface-variant max-w-2xl leading-relaxed">
+                Welcome to a community built on fair play, creativity, and adventure. Your journey in the ultimate SMP starts right here.
+            </p>
+</div>
+<div class="flex flex-col items-center gap-6 mt-4">
+<button class="group relative bg-primary text-on-primary px-12 py-5 rounded-full font-bold text-2xl transition-all active-btn shadow-2xl shadow-primary/25 overflow-hidden">
+<div class="absolute inset-0 bg-white/10 translate-y-full group-hover:translate-y-0 transition-transform"></div>
+<div class="relative flex items-center gap-3">
+<span class="material-symbols-outlined">bolt</span>
+        Join The Adventure
+    </div>
+</button>
+<div class="group bg-surface-container/40 backdrop-blur-md px-6 py-3 rounded-2xl border border-white/10 flex items-center gap-4 hover:border-primary/50 transition-colors cursor-pointer" onclick="navigator.clipboard.writeText('play.crackysmp.com')">
+<code class="text-primary font-mono font-bold tracking-widest text-lg">play.crackysmp.com</code>
+<div class="flex items-center gap-3 border-l border-white/10 pl-4">
+<div class="w-2.5 h-2.5 rounded-full bg-tertiary animate-pulse shadow-[0_0_10px_#6fe692]"></div>
+<span class="text-on-surface-variant text-sm font-semibold whitespace-nowrap">1,429 explorers online</span>
+</div>
+<span class="material-symbols-outlined text-on-surface-variant text-[18px] group-hover:text-primary transition-colors">content_copy</span>
+</div>
+</div>
+</div>
+</header>
+<main class="relative z-20">
+<!-- Features -->
+<section class="max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop py-24">
+<div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+<div class="group bg-surface-container-low p-10 rounded-[2rem] border border-outline-variant/10 glow-hover relative overflow-hidden">
+<div class="absolute -right-4 -top-4 w-24 h-24 bg-primary/5 rounded-full blur-2xl group-hover:bg-primary/10 transition-colors"></div>
+<div class="w-14 h-14 bg-primary/10 rounded-2xl flex items-center justify-center mb-8 text-primary shadow-inner">
+<span class="material-symbols-outlined text-[32px]">payments</span>
+</div>
+<h3 class="text-2xl font-bold mb-4">Thriving Economy</h3>
+<p class="text-on-surface-variant leading-relaxed text-lg">Master the markets with player-run shops and a dynamic trading system built for growth.</p>
+</div>
+<div class="group bg-surface-container-low p-10 rounded-[2rem] border border-outline-variant/10 glow-hover relative overflow-hidden">
+<div class="absolute -right-4 -top-4 w-24 h-24 bg-primary/5 rounded-full blur-2xl group-hover:bg-primary/10 transition-colors"></div>
+<div class="w-14 h-14 bg-primary/10 rounded-2xl flex items-center justify-center mb-8 text-primary shadow-inner">
+<span class="material-symbols-outlined text-[32px]">verified_user</span>
+</div>
+<h3 class="text-2xl font-bold mb-4">Integrity First</h3>
+<p class="text-on-surface-variant leading-relaxed text-lg">Our custom-engineered anti-cheat ensures a transparent and level playing field for everyone.</p>
+</div>
+<div class="group bg-surface-container-low p-10 rounded-[2rem] border border-outline-variant/10 glow-hover relative overflow-hidden">
+<div class="absolute -right-4 -top-4 w-24 h-24 bg-primary/5 rounded-full blur-2xl group-hover:bg-primary/10 transition-colors"></div>
+<div class="w-14 h-14 bg-primary/10 rounded-2xl flex items-center justify-center mb-8 text-primary shadow-inner">
+<span class="material-symbols-outlined text-[32px]">landscape</span>
+</div>
+<h3 class="text-2xl font-bold mb-4">Bespoke Terrain</h3>
+<p class="text-on-surface-variant leading-relaxed text-lg">Explore a handcrafted world featuring unique biomes and hidden wonders waiting to be found.</p>
+</div>
+</div>
+</section>
+<!-- News & Leaderboard -->
+<section class="max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop py-24 border-t border-outline-variant/10">
+<div class="grid grid-cols-1 lg:grid-cols-3 gap-16">
+<!-- News Column -->
+<div class="lg:col-span-2 space-y-10">
+<div class="flex items-center justify-between">
+<h2 class="text-3xl font-bold flex items-center gap-4">
+<span class="material-symbols-outlined text-primary text-[36px]">campaign</span>
+                        Latest Announcements
+                    </h2>
+<a class="text-primary text-sm font-bold hover:underline active-btn px-4 py-2" href="#">Browse Archive</a>
+</div>
+<div class="group cursor-pointer">
+<div class="relative aspect-[21/10] rounded-[2rem] overflow-hidden mb-6 shadow-2xl">
+<img alt="Season 5" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDzq4puejHgeh5NgVAWx5SsDFIZaE6W4RauFBAo6kOFJUCEzHVzOr3RKipV8paXfugMj-Vwb1hgp3gi2RyUyLo24EAUyimuhop6YHfcqIzaX5y2DlOKMMxBwv8e7DDamJ2GCiHbvpsjuwVUrCH6rculu-f4O_rDxAez1yxbQeSoEdkqo3QTyEOqys9-yOGqi4s6khFIL8VZtrCsxJ-bcR3g7QkcGgZq4XKkBk_GhB9xAZ-T7Mie3IWoYRhjns4iXW7Zd9y8n_PZ0UxV"/>
+<div class="absolute inset-0 bg-gradient-to-t from-background/90 via-transparent to-transparent opacity-60 group-hover:opacity-40 transition-opacity"></div>
+<div class="absolute top-6 left-6 bg-secondary-container text-white text-[12px] font-bold px-4 py-1.5 rounded-full uppercase tracking-widest shadow-lg">New Season</div>
+</div>
+<h3 class="text-3xl font-bold mb-3 group-hover:text-primary transition-colors">Season 5: The Obsidian Uprising</h3>
+<p class="text-on-surface-variant text-lg leading-relaxed line-clamp-2 mb-4">A fresh world, updated item sets, and a complete economy reboot. We've listened to your feedback and can't wait to see what you build.</p>
+<div class="flex items-center gap-3 text-primary font-bold group-hover:translate-x-2 transition-transform">
+    Read more
+    <span class="material-symbols-outlined">trending_flat</span>
+</div>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+<div class="flex gap-5 items-center p-6 bg-surface-container/40 rounded-2xl border border-white/5 hover:border-primary/30 transition-all cursor-pointer group active-btn">
+<div class="w-20 h-20 rounded-xl overflow-hidden shrink-0 shadow-lg">
+<img alt="Update" class="w-full h-full object-cover group-hover:scale-110 transition-transform" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCP1UXD9bmBf7hvASjA6a6fDrhzUZKRnjVQ7LLbFF6dce3k3A2XP65NE4jhwrLChFCDxwNUXTP2jzDuWzhObG6v9AvR--V-35YR9CH65hsZxZJcjIP_S5bx7D9svPKbkcUO9i3A_3gOeVGL-_VHpN4gfVqmw5Ve1Lqw62rEo40cOpTNEfKxt3dnQgUZRwp-jNN6HI5aKsxeHxtWs6m04LCBC_VMH5_tbg6t3bTm60Apjxvw3g8KdX2bR33Uxn8qhv1jw1t6LLS-7tmS"/>
+</div>
+<div>
+<span class="text-[11px] font-bold text-primary uppercase tracking-wider">Patch Notes • Oct 18</span>
+<h4 class="font-bold text-base group-hover:text-primary transition-colors">Release v2.4.1 Balance Changes</h4>
+</div>
+</div>
+<div class="flex gap-5 items-center p-6 bg-surface-container/40 rounded-2xl border border-white/5 hover:border-tertiary/30 transition-all cursor-pointer group active-btn">
+<div class="w-20 h-20 rounded-xl overflow-hidden shrink-0 shadow-lg">
+<img alt="Event" class="w-full h-full object-cover group-hover:scale-110 transition-transform" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDce2B7LuXZxUv4n6TNhDNNU-Ce_J7a8Vul7upUWZQIORftr73Amiq6R5X-sLPnHNHs_Xd_HUTnPNiz97UduWMRYp_gmcmftk8yXZt3u2HiZseU4DRGJhJF-QWTuPu39ZmMDDoZDom6ysoz3d6AqClszSg2Q8dnl6MH8qFmIqna3iDZzUNEy3wtr9MVkS9_f0trW1UihxWvffj3wTTaJ50l-tYel9UywVsVq4IxrbR-OYsHMhay1ztDODNS9jIlgLUAnxXW4VCegrHj"/>
+</div>
+<div>
+<span class="text-[11px] font-bold text-tertiary uppercase tracking-wider">Community Event • Oct 12</span>
+<h4 class="font-bold text-base group-hover:text-tertiary transition-colors">Halloween Build Showdown</h4>
+</div>
+</div>
+</div>
+</div>
+<!-- Leaderboard Column -->
+<div class="space-y-10">
+<h2 class="text-3xl font-bold flex items-center gap-4">
+<span class="material-symbols-outlined text-primary text-[36px]">military_tech</span>
+                    Hall of Fame
+                </h2>
+<div class="bg-surface-container-low rounded-3xl border border-outline-variant/10 overflow-hidden shadow-2xl">
+<div class="p-6 border-b border-outline-variant/10 bg-surface-container flex items-center justify-between">
+<span class="text-xs font-bold text-on-surface-variant uppercase tracking-[0.2em]">Competitor</span>
+<span class="text-xs font-bold text-on-surface-variant uppercase tracking-[0.2em]">Status</span>
+</div>
+<div class="divide-y divide-outline-variant/5">
+<div class="p-6 flex items-center justify-between hover:bg-white/5 transition-all group cursor-default">
+<div class="flex items-center gap-4">
+<span class="font-mono text-primary font-bold text-lg">01.</span>
+<span class="font-bold text-lg group-hover:translate-x-1 transition-transform">NotchKiller99</span>
+</div>
+<span class="text-xs font-bold px-3 py-1.5 bg-primary/10 text-primary rounded-full border border-primary/20">Obsidian Titan</span>
+</div>
+<div class="p-6 flex items-center justify-between hover:bg-white/5 transition-all group cursor-default">
+<div class="flex items-center gap-4">
+<span class="font-mono text-on-surface-variant font-bold text-lg">02.</span>
+<span class="font-bold text-lg group-hover:translate-x-1 transition-transform">DiamondMiner</span>
+</div>
+<span class="text-xs font-bold px-3 py-1.5 bg-secondary-container/10 text-secondary-container rounded-full border border-secondary-container/20">Gold Veteran</span>
+</div>
+<div class="p-6 flex items-center justify-between hover:bg-white/5 transition-all group cursor-default">
+<div class="flex items-center gap-4">
+<span class="font-mono text-on-surface-variant font-bold text-lg">03.</span>
+<span class="font-bold text-lg group-hover:translate-x-1 transition-transform">PvPGodx</span>
+</div>
+<span class="text-xs font-bold px-3 py-1.5 bg-surface-variant text-on-surface-variant rounded-full border border-white/5">Iron Guard</span>
+</div>
+<div class="p-6 flex items-center justify-between hover:bg-white/5 transition-all group cursor-default">
+<div class="flex items-center gap-4">
+<span class="font-mono text-on-surface-variant font-bold text-lg">04.</span>
+<span class="font-bold text-lg group-hover:translate-x-1 transition-transform">CraftyBuilder</span>
+</div>
+<span class="text-xs font-bold px-3 py-1.5 bg-surface-variant text-on-surface-variant rounded-full border border-white/5">Iron Guard</span>
+</div>
+</div>
+</div>
+<div class="p-10 bg-primary/5 rounded-[2rem] border border-primary/20 text-center relative overflow-hidden group">
+<div class="absolute inset-0 bg-primary/5 translate-y-full group-h
